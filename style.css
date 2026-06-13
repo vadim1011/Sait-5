@@ -1,0 +1,2920 @@
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Play";
+    src: url(asd/PlayfairDisplay-VariableFont_wght.ttf);
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    background-image: url(photos/coffee_fon.png);
+    height: 99vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.site-header {
+    width: 98vw;
+    height: 18vh;
+}
+
+.main-nav {
+    width: 98vw;
+    height: 70%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "Play", sans-serif;
+}
+
+.main-nav .brand-name {
+    font-weight: 900;
+    color: white;
+    font-size: 35px;
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.nav-links {
+    width: 33%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-item {
+    list-style: none;
+}
+
+.nav-anchor {
+    text-decoration: none;
+    color: white;
+}
+
+.auth-block {
+    width: 12%;
+    height: 20%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-family: "Play", sans-serif;
+}
+
+.signup-btn {
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    width: 100px;
+    height: 48px;
+    border-radius: 30px;
+    box-shadow: 0 0 1vh #F9C06A;
+}
+
+.hero-content {
+    width: 40vw;
+    height: 88vh;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.hero-inner {
+    width: 30vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    font-family: "Play", sans-serif;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    color: white;
+}
+
+.hero-title {
+    width: 25vw;
+    font-size: 220px;
+    color: white;
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 270px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-description {
+    font-size: 20px;
+    color: white;
+}
+
+.hero-cta {
+    width: 134px;
+    height: 48px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 30px;
+    font-family: "Play", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about-section {
+    width: 99vw;
+}
+
+.about-wrapper {
+    width: 99vw;
+}
+
+.about-inner {
+    width: 85vw;
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+.about-text {
+    width: 585px;
+    height: 440px;
+    font-family: "Play", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.section-title {
+    color: #603809;
+    font-size: 40px;
+    width: 582px;
+    height: 72px;
+}
+
+.section-text {
+    width: 585px;
+    height: 170px;
+    font-size: 20px;
+    color: #707070;
+}
+
+.about-btn {
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    width: 134px;
+    height: 48px;
+    border-radius: 30px;
+    box-shadow: 0 0 1vh #F9C06A;
+    font-family: "Play", sans-serif;
+}
+
+.about-image img {
+    width: 450px;
+    height: 430px;
+}
+
+.decor-image {
+    position: relative;
+    bottom: 8vh;
+    width: 60vw;
+    height: 230px;
+}
+
+/* ===== MENU SECTION ===== */
+.menu-header {
+    width: 94vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Play", sans-serif;
+}
+
+.menu-title-block .section-title {
+    color: #603809;
+    font-size: 54px;
+}
+
+.menu-title-block .section-subtitle {
+    display: flex;
+    justify-content: center;
+    color: #707070;
+    font-size: 20px;
+    height: 5vh;
+}
+
+.menu-section {
+    height: 70vh;
+}
+
+.products-container {
+    width: 94vw;
+    height: 46vh;
+    display: flex;
+    justify-content: center;
+    font-family: "Play", sans-serif;
+}
+
+.products-grid {
+    width: 67vw;
+    height: 41vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.product-card {
+    width: 280px;
+    height: 364px;
+    background-color: #FFF9F1;
+}
+
+.products-grid .product-name {
+    width: 14vw;
+    height: 4vh;
+    font-size: 22px;
+    color: #603809;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-grid .product-recipe {
+    width: 14vw;
+    height: 3vh;
+    color: #1E1E1E;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-grid .product-price {
+    width: 14vw;
+    height: 3vh;
+    color: #603809;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-btn {
+    width: 120px;
+    height: 44px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    font-size: 16px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 4vw;
+    top: 2vh;
+}
+
+.decor-bottom {
+    width: 99vw;
+    display: flex;
+    justify-content: end;
+    position: relative;
+    bottom: 15vh;
+}
+
+/* ===== FEATURES SECTION ===== */
+.features-header {
+    width: 94vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Play", sans-serif;
+}
+
+.features-title-block .section-title {
+    color: #603809;
+    font-size: 54px;
+}
+
+.features-title-block .section-subtitle {
+    color: #707070;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.features-container {
+    width: 94vw;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    font-family: "Play", sans-serif;
+}
+
+.features-grid {
+    width: 67vw;
+    height: 41vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.feature-card {
+    width: 280px;
+    height: 284px;
+    background-color: #FFF9F1;
+}
+
+.feature-card:nth-child(1) {
+    background-color: #FFEED8;
+}
+
+.features-grid .feature-icon {
+    width: 14vw;
+    height: 14vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.features-grid .feature-name {
+    display: flex;
+    justify-content: center;
+    width: 14vw;
+    font-size: 28px;
+    color: #603809;
+}
+
+.feature-desc {
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+}
+
+.feature-desc p {
+    color: #707070;
+    font-size: 20px;
+    width: 10vw;
+    display: flex;
+    justify-content: center;
+}
+
+/* ===== CTA BLOCK ===== */
+.cta-block {
+    width: 90vw;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: "Play", sans-serif;
+    height: 21vh;
+}
+
+.cta-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cta-text {
+    color: #707070;
+    font-size: 20px;
+}
+
+.cta-title {
+    color: #603809;
+}
+
+.cta-btn {
+    width: 134px;
+    height: 48px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+/* ===== PROMO SECTION ===== */
+.promo-section {
+    background-image: url(photos/coffon.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.promo-wrapper {
+    width: 99vw;
+    display: flex;
+    justify-content: space-around;
+}
+
+.promo-content {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    font-family: "Play", sans-serif;
+}
+
+.promo-title {
+    width: 30vw;
+    height: 17vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.promo-title h1 {
+    font-size: 54px;
+}
+
+.promo-text p {
+    font-size: 20px;
+    color: white;
+    width: 26vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.promo-btn {
+    width: 134px;
+    height: 48px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 30px;
+    font-family: "Play", sans-serif;
+    font-weight: 800;
+}
+
+.promo-cup {
+    position: relative;
+    left: 18vw;
+}
+
+.promo-bean {
+    position: relative;
+    left: 6vw;
+}
+
+/* ===== REVIEWS SECTION ===== */
+.reviews-section {
+    height: 90vh;
+    font-family: "Play", sans-serif;
+}
+
+.reviews-header {
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reviews-header .section-title {
+    color: #603809;
+    font-size: 54px;
+}
+
+.reviews-header .section-subtitle {
+    color: #707070;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.reviews-slider {
+    width: 91vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.review-card {
+    width: 50vw;
+    height: 52vh;
+    background-color: #FFF9F1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.review-text {
+    width: 40vw;
+    height: 38vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.review-text p {
+    font-size: 18px;
+    color: #707070;
+    line-height: 36px;
+}
+
+.reviewer-name {
+    color: #603809;
+    font-size: 32px;
+    height: 6vh;
+}
+
+.reviewer-role {
+    color: #707070;
+    font-size: 20px;
+}
+
+.reviewer-photo {
+    position: relative;
+    top: 5vh;
+}
+
+.quote-mark {
+    color: #603809;
+    font-size: 90px;
+    position: relative;
+    right: 20vw;
+    top: 10vh;
+}
+
+.slider-prev {
+    position: relative;
+    left: 7vw;
+    width: 82px;
+    height: 80px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 16px;
+}
+
+.slider-next {
+    position: relative;
+    left: 52vw;
+    width: 82px;
+    height: 80px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 16px;
+}
+
+/* ===== NEWSLETTER SECTION ===== */
+.newsletter-section {
+    background-image: url(photos/Group\ 46.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 35vh;
+}
+
+.newsletter-wrapper {
+    width: 96vw;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter-inner {
+    font-family: "Play", sans-serif;
+}
+
+.newsletter-inner .section-title {
+    color: white;
+    font-size: 54px;
+    height: 17vh;
+    display: flex;
+    align-items: center;
+}
+
+.newsletter-inner .section-subtitle {
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    height: 6vh;
+}
+
+.form-block {
+    height: 8vh;
+}
+
+.email-input {
+    width: 580px;
+    height: 60px;
+    background-color: #FFF9F1;
+    border: 1px solid #FFF9F1;
+    border-radius: 10px;
+    font-family: "Play", sans-serif;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 20px;
+    color: #707070;
+}
+
+.submit-btn {
+    position: relative;
+    left: 27vw;
+    bottom: 6.3vh;
+    width: 137px;
+    height: 60px;
+    background-color: #F9C06A;
+    border: 1px solid #F9C06A;
+    border-radius: 10px;
+    font-family: "Play", sans-serif;
+    font-size: 22px;
+    color: #603809;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background-image: url(photos/fotter_image.png);
+    height: 70vh;
+    background-color: #603809;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer-decor {
+    position: relative;
+    bottom: 15vh;
+    width: 99vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-content {
+    width: 90vw;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-inner {
+    width: 70vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-brand {
+    width: 19vw;
+    height: 25vh;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+
+.footer-brand .footer-title {
+    font-size: 54px;
+    color: white;
+    font-family: "Clicker Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    height: 8vh;
+}
+
+.footer-brand .footer-text {
+    color: white;
+    font-size: 14px;
+    font-family: "Play", sans-serif;
+    height: 14vh;
+}
+
+.footer-col {
+    width: 9vw;
+    height: 24vh;
+    line-height: 34px;
+    font-family: "Play", sans-serif;
+}
+
+.col-title {
+    color: white;
+    font-size: 26px;
+    height: 8vh;
+}
+
+.col-link {
+    color: white;
+    font-size: 18px;
+}
+
+/* ===== RESPONSIVE 430-809px ===== */
+@media (min-width:430px) and (max-width:809px) {
+    .hero-section {
+        background-image: url(photos/coffee_fon.png);
+        height: 99vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .site-header {
+        width: 30vw;
+        height: 18vh;
+    }
+
+    .main-nav {
+        width: 99vw;
+        height: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .main-nav .brand-name {
+        font-weight: 900;
+        color: white;
+        font-size: 18px;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .nav-links {
+        width: 33%;
+        font-size: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nav-item {
+        list-style: none;
+    }
+
+    .nav-anchor {
+        text-decoration: none;
+        color: white;
+    }
+
+    .auth-block {
+        width: 12%;
+        height: 20%;
+        display: flex;
+        font-size: 10px;
+        justify-content: space-around;
+        align-items: center;
+        color: white;
+        font-family: "Play", sans-serif;
+    }
+
+    .signup-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 50px;
+        height: 38px;
+        font-size: 10px;
+        border-radius: 30px;
+        box-shadow: 0 0 1vh #F9C06A;
+    }
+
+    .hero-content {
+        width: 40vw;
+        height: 88vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .hero-inner {
+        width: 30vw;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+        color: white;
+    }
+
+    .hero-title {
+        width: 25vw;
+        font-size: 80px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 160px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-description {
+        width: 55vw;
+    }
+
+    .hero-cta {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+    }
+
+    .about-section {
+        width: 50vw;
+    }
+
+    .about-wrapper {
+        width: 40vw;
+    }
+
+    .about-inner {
+        width: 85vw;
+        height: 40vh;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .about-text {
+        width: 50vw;
+        height: 35vh;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .about-text .section-title {
+        color: #603809;
+        font-size: 18px;
+        width: 46vw;
+        height: 4vh;
+    }
+
+    .about-text .section-text {
+        width: 84vw;
+        height: 16vh;
+        font-size: 16px;
+        color: #707070;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 90px;
+        height: 35px;
+        border-radius: 30px;
+        font-size: 12px;
+        box-shadow: 0 0 1vh #F9C06A;
+        font-family: "Play", sans-serif;
+    }
+
+    .about-image img {
+        width: 450px;
+        height: 430px;
+        display: none;
+    }
+
+    .decor-image {
+        position: relative;
+        bottom: 8vh;
+        width: 60vw;
+        height: 230px;
+        display: none;
+    }
+
+    .menu-section {
+        height: 44vh;
+    }
+
+    .menu-header {
+        width: 92vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .menu-title-block .section-title {
+        color: #603809;
+        font-size: 22px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .menu-title-block .section-subtitle {
+        display: flex;
+        justify-content: center;
+        color: #707070;
+        font-size: 10px;
+        height: 5vh;
+    }
+
+    .products-container {
+        width: 90vw;
+        height: 46vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+        flex-wrap: wrap;
+    }
+
+    .products-grid {
+        width: 67vw;
+        height: 20vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid img {
+        width: 80px;
+        height: 70px;
+    }
+
+    .product-card {
+        width: 80px;
+        height: 190px;
+        background-color: #FFF9F1;
+    }
+
+    .products-grid .product-name {
+        width: 16vw;
+        height: 4vh;
+        font-size: 12px;
+        color: #603809;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-recipe {
+        width: 18vw;
+        height: 3vh;
+        color: #1E1E1E;
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-price {
+        width: 16vw;
+        height: 3vh;
+        color: #603809;
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .order-btn {
+        width: 50px;
+        height: 28px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        font-size: 16px;
+        border-radius: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        font-size: 8px;
+    }
+
+    .decor-bottom {
+        width: 99vw;
+        display: flex;
+        justify-content: end;
+        position: relative;
+        bottom: 15vh;
+        display: none;
+    }
+
+    .features-header {
+        width: 94vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-title-block .section-title {
+        color: #603809;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .features-title-block .section-subtitle {
+        color: #707070;
+        font-size: 16px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .features-container {
+        width: 94vw;
+        height: 28vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-grid {
+        width: 67vw;
+        height: 25vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 285px;
+        height: 190px;
+        background-color: #FFF9F1;
+    }
+
+    .feature-card:nth-child(1) {
+        background-color: #FFEED8;
+    }
+
+    .features-grid .feature-icon {
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .features-grid img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .features-grid .feature-name {
+        display: flex;
+        justify-content: center;
+        width: 14vw;
+        font-size: 12px;
+        color: #603809;
+    }
+
+    .feature-desc {
+        width: 15vw;
+        height: 12vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .feature-desc p {
+        color: #707070;
+        font-size: 10px;
+        width: 12vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .cta-block {
+        width: 90vw;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        font-family: "Play", sans-serif;
+        height: 14vh;
+    }
+
+    .cta-inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .cta-text {
+        color: #707070;
+        font-size: 14px;
+    }
+
+    .cta-title {
+        color: #603809;
+        font-size: 20px;
+    }
+
+    .cta-btn {
+        width: 80px;
+        height: 30px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-size: 15px;
+        font-size: 12px;
+    }
+
+    .promo-section {
+        background-image: url(photos/coffon.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .promo-wrapper {
+        width: 99vw;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .promo-content {
+        width: 60vw;
+        height: 35vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .promo-title {
+        width: 58vw;
+        height: 14vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .promo-title h1 {
+        font-size: 24px;
+    }
+
+    .promo-text p {
+        font-size: 20px;
+        color: white;
+        width: 66vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .promo-btn {
+        width: 100px;
+        height: 30px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 800;
+        font-size: 12px;
+    }
+
+    .promo-cup {
+        position: relative;
+        left: 18vw;
+        display: none;
+    }
+
+    .promo-bean {
+        position: relative;
+        left: 6vw;
+        display: none;
+    }
+
+    .reviews-section {
+        height: 90vh;
+        font-family: "Play", sans-serif;
+    }
+
+    .reviews-header {
+        height: 15vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .reviews-header .section-title {
+        color: #603809;
+        font-size: 24px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .reviews-header .section-subtitle {
+        color: #707070;
+        font-size: 14px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .reviews-slider {
+        width: 91vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-card {
+        width: 90vw;
+        height: 57vh;
+        background-color: #FFF9F1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .review-text {
+        width: 65vw;
+        height: 45vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-text p {
+        font-size: 14px;
+        color: #707070;
+        line-height: 36px;
+    }
+
+    .reviewer-name {
+        color: #603809;
+        font-size: 24px;
+        height: 6vh;
+    }
+
+    .reviewer-role {
+        color: #707070;
+        font-size: 20px;
+    }
+
+    .reviewer-photo {
+        position: relative;
+        top: 5vh;
+    }
+
+    .quote-mark {
+        color: #603809;
+        font-size: 90px;
+        position: relative;
+        right: 40vw;
+        top: 10vh;
+    }
+
+    .slider-prev {
+        position: relative;
+        left: 12vw;
+        width: 50px;
+        height: 45px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .slider-next {
+        position: relative;
+        left: 77vw;
+        width: 50px;
+        height: 45px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .newsletter-section {
+        background-image: url(photos/Group\ 46.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 35vh;
+    }
+
+    .newsletter-wrapper {
+        width: 96vw;
+        height: 30vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .newsletter-inner {
+        font-family: "Play", sans-serif;
+    }
+
+    .newsletter-inner .section-title {
+        color: white;
+        font-size: 24px;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .newsletter-inner .section-subtitle {
+        color: white;
+        font-size: 12px;
+        display: flex;
+        justify-content: center;
+        height: 6vh;
+    }
+
+    .form-block {
+        height: 8vh;
+    }
+
+    .email-input {
+        width: 380px;
+        height: 50px;
+        background-color: #FFF9F1;
+        border: 1px solid #FFF9F1;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        font-size: 16px;
+        color: #707070;
+    }
+
+    .submit-btn {
+        position: relative;
+        left: 63vw;
+        bottom: 5.8vh;
+        width: 115px;
+        height: 50px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        color: #603809;
+        font-size: 16px;
+    }
+
+    .footer-decor {
+        position: relative;
+        bottom: 15vh;
+        width: 99vw;
+        display: flex;
+        justify-content: space-between;
+        display: none;
+    }
+
+    .site-footer {
+        background-image: url(photos/fotter_image.png);
+        height: 70vh;
+        background-color: #603809;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .footer-content {
+        width: 80vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer-inner {
+        width: 80vw;
+        height: 40vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .footer-brand {
+        width: 25vw;
+        height: 25vh;
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .footer-brand .footer-title {
+        font-size: 24px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        height: 6vh;
+    }
+
+    .footer-brand .footer-text {
+        color: white;
+        font-size: 11px;
+        font-family: "Play", sans-serif;
+        height: 14vh;
+        width: 30vw;
+    }
+
+    .footer-brand img {
+        position: relative;
+        top: 9vh;
+        width: 26vw;
+    }
+
+    .footer-col {
+        width: 9vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .col-title {
+        color: white;
+        font-size: 14px;
+        height: 4vh;
+    }
+
+    .col-link {
+        color: white;
+        font-size: 11px;
+    }
+
+    .footer-col:nth-child(3) {
+        width: 10vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .footer-col:nth-child(3) .col-title {
+        color: white;
+        font-size: 14px;
+        height: 4vh;
+        width: 30vw;
+    }
+
+    .footer-col:nth-child(3) .col-link {
+        color: white;
+        font-size: 11px;
+        width: 35vw;
+    }
+}
+
+/* ===== RESPONSIVE 810-1330px ===== */
+@media (min-width:810px) and (max-width:1330px) {
+    .hero-section {
+        background-image: url(photos/coffee_fon.png);
+        height: 99vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .site-header {
+        width: 30vw;
+        height: 18vh;
+    }
+
+    .main-nav {
+        width: 99vw;
+        height: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .main-nav .brand-name {
+        font-weight: 900;
+        color: white;
+        font-size: 25px;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .nav-links {
+        width: 33%;
+        font-size: 15px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .nav-item {
+        list-style: none;
+    }
+
+    .nav-anchor {
+        text-decoration: none;
+        color: white;
+    }
+
+    .auth-block {
+        width: 15%;
+        height: 20%;
+        display: flex;
+        font-size: 14px;
+        justify-content: space-around;
+        align-items: center;
+        color: white;
+        font-family: "Play", sans-serif;
+    }
+
+    .signup-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 60px;
+        height: 40px;
+        font-size: 12px;
+        border-radius: 30px;
+        box-shadow: 0 0 1vh #F9C06A;
+    }
+
+    .hero-content {
+        width: 55vw;
+        height: 88vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .hero-inner {
+        width: 40vw;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+        color: white;
+    }
+
+    .hero-title {
+        width: 50vw;
+        font-size: 200px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 240px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-description {
+        width: 55vw;
+    }
+
+    .hero-cta {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+    }
+
+    .about-section {
+        width: 99vw;
+    }
+
+    .about-wrapper {
+        width: 99vw;
+    }
+
+    .about-inner {
+        width: 99vw;
+        height: 45vh;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .about-text {
+        width: 400px;
+        height: 330px;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .about-text .section-title {
+        color: #603809;
+        font-size: 40px;
+        width: 582px;
+        height: 72px;
+    }
+
+    .about-text .section-text {
+        width: 400px;
+        height: 170px;
+        font-size: 18px;
+        color: #707070;
+    }
+
+    .about-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 110px;
+        height: 40px;
+        border-radius: 30px;
+        box-shadow: 0 0 1vh #F9C06A;
+        font-family: "Play", sans-serif;
+    }
+
+    .about-image img {
+        width: 310px;
+        height: 290px;
+    }
+
+    .decor-image {
+        position: relative;
+        bottom: 8vh;
+        width: 60vw;
+        height: 230px;
+        display: none;
+    }
+
+    .menu-title-block .section-title {
+        color: #603809;
+        font-size: 44px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .menu-title-block .section-subtitle {
+        display: flex;
+        justify-content: center;
+        color: #707070;
+        font-size: 19px;
+        height: 5vh;
+    }
+
+    .menu-section {
+        height: 46vh;
+    }
+
+    .products-container {
+        width: 94vw;
+        height: 38vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .products-grid {
+        width: 75vw;
+        height: 34vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .products-grid img {
+        width: 136px;
+        height: 100px;
+    }
+
+    .product-card {
+        width: 136px;
+        height: 231px;
+        background-color: #FFF9F1;
+    }
+
+    .products-grid .product-name {
+        width: 14vw;
+        height: 4vh;
+        font-size: 18px;
+        color: #603809;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-recipe {
+        width: 16vw;
+        height: 3vh;
+        color: #1E1E1E;
+        font-size: 13px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-price {
+        width: 16vw;
+        height: 3vh;
+        color: #603809;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .order-btn {
+        width: 100px;
+        height: 39px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        font-size: 14px;
+        border-radius: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        top: 2vh;
+    }
+
+    .decor-bottom {
+        width: 99vw;
+        display: flex;
+        justify-content: end;
+        position: relative;
+        bottom: 15vh;
+        display: none;
+    }
+
+    .features-header {
+        width: 94vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-title-block .section-title {
+        color: #603809;
+        font-size: 48px;
+    }
+
+    .features-title-block .section-subtitle {
+        color: #707070;
+        font-size: 19px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .features-container {
+        width: 94vw;
+        height: 32vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-grid {
+        width: 67vw;
+        height: 32vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .features-grid img {
+        width: 70px;
+        height: 60px;
+    }
+
+    .feature-card {
+        width: 280px;
+        height: 220px;
+        background-color: #FFF9F1;
+    }
+
+    .feature-card:nth-child(1) {
+        background-color: #FFEED8;
+    }
+
+    .features-grid .feature-icon {
+        width: 14vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .features-grid .feature-name {
+        display: flex;
+        justify-content: center;
+        width: 17vw;
+        font-size: 17px;
+        color: #603809;
+    }
+
+    .feature-desc {
+        width: 17vw;
+        height: 12vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .feature-desc p {
+        color: #707070;
+        font-size: 17px;
+        width: 13vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .cta-block {
+        width: 95vw;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        font-family: "Play", sans-serif;
+        height: 18vh;
+    }
+
+    .cta-inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .cta-text {
+        color: #707070;
+        font-size: 20px;
+    }
+
+    .cta-title {
+        color: #603809;
+    }
+
+    .cta-btn {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-size: 15px;
+    }
+
+    .promo-section {
+        background-image: url(photos/coffon.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .promo-wrapper {
+        width: 99vw;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .promo-content {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .promo-title {
+        width: 30vw;
+        height: 9vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+    }
+
+    .promo-title h1 {
+        font-size: 25px;
+    }
+
+    .promo-text p {
+        font-size: 20px;
+        color: white;
+        width: 26vw;
+        height: 15vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .promo-btn {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 800;
+        font-size: 15px;
+    }
+
+    .promo-cup {
+        position: relative;
+        left: 18vw;
+        display: none;
+    }
+
+    .promo-bean {
+        position: relative;
+        left: 6vw;
+        width: 400px;
+        height: 460px;
+    }
+
+    .reviews-section {
+        height: 90vh;
+        font-family: "Play", sans-serif;
+    }
+
+    .reviews-header {
+        height: 18vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .reviews-header .section-title {
+        color: #603809;
+        font-size: 44px;
+    }
+
+    .reviews-header .section-subtitle {
+        color: #707070;
+        font-size: 19px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .reviews-slider {
+        width: 85vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-card {
+        width: 70vw;
+        height: 60vh;
+        background-color: #FFF9F1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .review-text {
+        width: 40vw;
+        height: 38vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-text p {
+        font-size: 15px;
+        color: #707070;
+        line-height: 36px;
+    }
+
+    .reviewer-name {
+        color: #603809;
+        font-size: 28px;
+        height: 6vh;
+    }
+
+    .reviewer-role {
+        color: #707070;
+        font-size: 18px;
+    }
+
+    .reviewer-photo {
+        position: relative;
+        top: 2vh;
+    }
+
+    .quote-mark {
+        color: #603809;
+        font-size: 90px;
+        position: relative;
+        right: 25vw;
+        top: 10vh;
+    }
+
+    .slider-prev {
+        position: relative;
+        left: 15vw;
+        width: 82px;
+        height: 80px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .slider-next {
+        position: relative;
+        left: 70vw;
+        width: 82px;
+        height: 80px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .newsletter-section {
+        background-image: url(photos/Group\ 46.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 35vh;
+    }
+
+    .newsletter-wrapper {
+        width: 98vw;
+        height: 30vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .newsletter-inner {
+        font-family: "Play", sans-serif;
+    }
+
+    .newsletter-inner .section-title {
+        color: white;
+        font-size: 40px;
+        height: 10vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .newsletter-inner .section-subtitle {
+        color: white;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        height: 6vh;
+    }
+
+    .form-block {
+        height: 8vh;
+    }
+
+    .email-input {
+        width: 540px;
+        height: 50px;
+        background-color: #FFF9F1;
+        border: 1px solid #FFF9F1;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        font-size: 20px;
+        color: #707070;
+    }
+
+    .submit-btn {
+        position: relative;
+        left: 52vw;
+        bottom: 5.8vh;
+        width: 120px;
+        height: 50px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        font-size: 18px;
+        color: #603809;
+    }
+
+    .footer-decor {
+        position: relative;
+        bottom: 15vh;
+        width: 99vw;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .footer-decor img {
+        display: none;
+    }
+
+    .site-footer {
+        background-image: url(photos/fotter_image.png);
+        height: 55vh;
+        background-color: #603809;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .footer-content {
+        width: 90vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer-inner {
+        width: 80vw;
+        height: 45vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .footer-brand {
+        width: 19vw;
+        height: 26vh;
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .footer-brand .footer-title {
+        font-size: 38px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        height: 8vh;
+    }
+
+    .footer-brand .footer-text {
+        color: white;
+        font-size: 14px;
+        font-family: "Play", sans-serif;
+        height: 15vh;
+    }
+
+    .footer-brand img {
+        position: relative;
+        top: 14vh;
+    }
+
+    .footer-col {
+        width: 15vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .col-title {
+        color: white;
+        font-size: 26px;
+        height: 8vh;
+    }
+
+    .col-link {
+        color: white;
+        font-size: 18px;
+    }
+
+    .footer-col:nth-child(3) {
+        width: 10vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .footer-col:nth-child(3) .col-title {
+        color: white;
+        font-size: 26px;
+        height: 8vh;
+    }
+
+    .footer-col:nth-child(3) .col-link {
+        color: white;
+        font-size: 16px;
+        width: 19vw;
+    }
+}
+
+/* ===== RESPONSIVE 1439-1440px ===== */
+@media (min-width:1439px) and (max-width:1440px) {
+    .hero-section {
+        background-image: url(photos/coffee_fon.png);
+        height: 99vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .site-header {
+        width: 30vw;
+        height: 18vh;
+    }
+
+    .main-nav {
+        width: 99vw;
+        height: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .main-nav .brand-name {
+        font-weight: 900;
+        color: white;
+        font-size: 35px;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .nav-links {
+        width: 34%;
+        font-size: 18px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .nav-item {
+        list-style: none;
+    }
+
+    .nav-anchor {
+        text-decoration: none;
+        color: white;
+    }
+
+    .auth-block {
+        width: 15%;
+        height: 20%;
+        display: flex;
+        font-size: 18px;
+        justify-content: space-around;
+        align-items: center;
+        color: white;
+        font-family: "Play", sans-serif;
+    }
+
+    .signup-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 75px;
+        height: 45px;
+        font-size: 14px;
+        border-radius: 30px;
+        box-shadow: 0 0 1vh #F9C06A;
+    }
+
+    .hero-content {
+        width: 55vw;
+        height: 88vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .hero-inner {
+        width: 40vw;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .hero-subtitle {
+        font-size: 20px;
+        color: white;
+    }
+
+    .hero-title {
+        width: 32vw;
+        font-size: 220px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        line-height: 250px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-description {
+        width: 55vw;
+    }
+
+    .hero-cta {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+    }
+
+    .about-section {
+        width: 99vw;
+    }
+
+    .about-wrapper {
+        width: 99vw;
+        height: 50vh;
+    }
+
+    .about-inner {
+        width: 95vw;
+        height: 40vh;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .about-text {
+        width: 585px;
+        height: 440px;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .about-text .section-title {
+        color: #603809;
+        font-size: 40px;
+        width: 582px;
+        height: 72px;
+    }
+
+    .about-text .section-text {
+        width: 585px;
+        height: 170px;
+        font-size: 20px;
+        color: #707070;
+    }
+
+    .about-btn {
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        width: 134px;
+        height: 48px;
+        border-radius: 30px;
+        box-shadow: 0 0 1vh #F9C06A;
+        font-family: "Play", sans-serif;
+    }
+
+    .about-image img {
+        width: 370px;
+        height: 350px;
+    }
+
+    .decor-image {
+        position: relative;
+        bottom: 8vh;
+        width: 60vw;
+        height: 230px;
+        display: none;
+    }
+
+    .menu-header {
+        width: 94vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .menu-title-block .section-title {
+        color: #603809;
+        font-size: 54px;
+    }
+
+    .menu-title-block .section-subtitle {
+        display: flex;
+        justify-content: center;
+        color: #707070;
+        font-size: 20px;
+        height: 8vh;
+    }
+
+    .menu-section {
+        height: 55vh;
+    }
+
+    .products-container {
+        width: 98vw;
+        height: 46vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .products-grid {
+        width: 65vw;
+        height: 41vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .products-grid img {
+        width: 200px;
+        height: 140px;
+    }
+
+    .product-card {
+        width: 200px;
+        height: 270px;
+        background-color: #FFF9F1;
+    }
+
+    .products-grid .product-name {
+        width: 14vw;
+        height: 4vh;
+        font-size: 22px;
+        color: #603809;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-recipe {
+        width: 14vw;
+        height: 3vh;
+        color: #1E1E1E;
+        font-size: 16px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .products-grid .product-price {
+        width: 14vw;
+        height: 3vh;
+        color: #603809;
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .order-btn {
+        width: 120px;
+        height: 44px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        font-size: 16px;
+        border-radius: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        left: 3vw;
+        top: 2vh;
+    }
+
+    .decor-bottom {
+        width: 99vw;
+        display: flex;
+        justify-content: end;
+        position: relative;
+        bottom: 15vh;
+        display: none;
+    }
+
+    .features-header {
+        width: 97vw;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-title-block .section-title {
+        color: #603809;
+        font-size: 48px;
+    }
+
+    .features-title-block .section-subtitle {
+        color: #707070;
+        font-size: 19px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .features-container {
+        width: 99vw;
+        height: 40vh;
+        display: flex;
+        justify-content: center;
+        font-family: "Play", sans-serif;
+    }
+
+    .features-grid {
+        width: 65vw;
+        height: 41vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .features-grid img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .feature-card {
+        width: 200px;
+        height: 284px;
+        background-color: #FFF9F1;
+    }
+
+    .feature-card:nth-child(1) {
+        background-color: #FFEED8;
+    }
+
+    .features-grid .feature-icon {
+        width: 14vw;
+        height: 14vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .features-grid .feature-name {
+        display: flex;
+        justify-content: center;
+        width: 14vw;
+        font-size: 24px;
+        color: #603809;
+    }
+
+    .feature-desc {
+        width: 15vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .feature-desc p {
+        color: #707070;
+        font-size: 19px;
+        width: 10vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .cta-block {
+        width: 99vw;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        font-family: "Play", sans-serif;
+        height: 21vh;
+    }
+
+    .cta-inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .cta-text {
+        color: #707070;
+        font-size: 20px;
+    }
+
+    .cta-title {
+        color: #603809;
+    }
+
+    .cta-btn {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-size: 15px;
+    }
+
+    .promo-section {
+        background-image: url(photos/coffon.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .promo-wrapper {
+        width: 99vw;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .promo-content {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: column;
+        font-family: "Play", sans-serif;
+    }
+
+    .promo-title {
+        width: 30vw;
+        height: 13vh;
+        color: white;
+        display: flex;
+        justify-content: center;
+    }
+
+    .promo-title h1 {
+        font-size: 40px;
+    }
+
+    .promo-text p {
+        font-size: 20px;
+        color: white;
+        width: 26vw;
+        height: 12vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .promo-btn {
+        width: 134px;
+        height: 48px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 30px;
+        font-family: "Play", sans-serif;
+        font-weight: 800;
+    }
+
+    .promo-cup {
+        position: relative;
+        left: 18vw;
+    }
+
+    .promo-bean {
+        position: relative;
+        left: 6vw;
+    }
+
+    .reviews-section {
+        height: 85vh;
+        font-family: "Play", sans-serif;
+    }
+
+    .reviews-header {
+        height: 18vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .reviews-header .section-title {
+        color: #603809;
+        font-size: 48px;
+    }
+
+    .reviews-header .section-subtitle {
+        color: #707070;
+        font-size: 19px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .reviews-slider {
+        width: 91vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-card {
+        width: 50vw;
+        height: 52vh;
+        background-color: #FFF9F1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .review-text {
+        width: 40vw;
+        height: 38vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .review-text p {
+        font-size: 18px;
+        color: #707070;
+        line-height: 36px;
+    }
+
+    .reviewer-name {
+        color: #603809;
+        font-size: 32px;
+        height: 6vh;
+    }
+
+    .reviewer-role {
+        color: #707070;
+        font-size: 20px;
+    }
+
+    .reviewer-photo {
+        position: relative;
+        top: 1vh;
+    }
+
+    .quote-mark {
+        color: #603809;
+        font-size: 90px;
+        position: relative;
+        right: 22vw;
+        top: 10vh;
+    }
+
+    .slider-prev {
+        position: relative;
+        left: 9vw;
+        width: 82px;
+        height: 80px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .slider-next {
+        position: relative;
+        left: 53vw;
+        width: 82px;
+        height: 80px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 16px;
+    }
+
+    .newsletter-section {
+        background-image: url(photos/Group\ 46.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 35vh;
+    }
+
+    .newsletter-wrapper {
+        width: 99vw;
+        height: 30vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .newsletter-inner {
+        font-family: "Play", sans-serif;
+    }
+
+    .newsletter-inner .section-title {
+        color: white;
+        font-size: 45px;
+        height: 10vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .newsletter-inner .section-subtitle {
+        color: white;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        height: 6vh;
+    }
+
+    .form-block {
+        height: 8vh;
+    }
+
+    .email-input {
+        width: 580px;
+        height: 60px;
+        background-color: #FFF9F1;
+        border: 1px solid #FFF9F1;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        font-size: 20px;
+        color: #707070;
+    }
+
+    .submit-btn {
+        position: relative;
+        left: 31vw;
+        bottom: 6.9vh;
+        width: 137px;
+        height: 60px;
+        background-color: #F9C06A;
+        border: 1px solid #F9C06A;
+        border-radius: 10px;
+        font-family: "Play", sans-serif;
+        font-size: 22px;
+        color: #603809;
+    }
+
+    .footer-decor {
+        position: relative;
+        bottom: 15vh;
+        width: 99vw;
+        display: flex;
+        justify-content: space-between;
+        display: none;
+    }
+
+    .site-footer {
+        background-image: url(photos/fotter_image.png);
+        height: 50vh;
+        background-color: #603809;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .footer-content {
+        width: 90vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer-inner {
+        width: 70vw;
+        height: 40vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .footer-brand {
+        width: 19vw;
+        height: 26vh;
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .footer-brand .footer-title {
+        font-size: 54px;
+        color: white;
+        font-family: "Clicker Script", cursive;
+        font-weight: 400;
+        font-style: normal;
+        height: 8vh;
+    }
+
+    .footer-brand .footer-text {
+        color: white;
+        font-size: 14px;
+        font-family: "Play", sans-serif;
+        height: 15vh;
+    }
+
+    .footer-col {
+        width: 9vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .col-title {
+        color: white;
+        font-size: 26px;
+        height: 8vh;
+    }
+
+    .col-link {
+        color: white;
+        font-size: 18px;
+    }
+
+    .footer-col:nth-child(3) {
+        width: 10vw;
+        height: 24vh;
+        line-height: 34px;
+        font-family: "Play", sans-serif;
+    }
+
+    .footer-col:nth-child(3) .col-title {
+        color: white;
+        font-size: 26px;
+        height: 8vh;
+    }
+
+    .footer-col:nth-child(3) .col-link {
+        color: white;
+        font-size: 18px;
+        width: 19vw;
+    }
+}
